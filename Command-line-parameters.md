@@ -21,3 +21,6 @@ Enables Engine profiling which only works with the Arma profiling binary. This g
     * `-profilerEngineMTO` Only displays Engine profiling zones that occur in the Main Thread, as other threads are usually not interesting.
     * `-profilerEngineNoFile` Hides all zones in the "file" category. There are a lot of file events and most of them are not interesting.
     * `-profilerEngineNoMem` Hides all zones in the "memory" category. These are memory alloc/realloc/dealloc and such. Usually not interesting.
+
+* `-profilerNoPaths`
+Omits paths to script files, thus reducing required bandwidth and memory.
