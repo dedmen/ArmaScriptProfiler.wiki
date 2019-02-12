@@ -17,10 +17,10 @@ Only works if SQF-Assembly addon is available (which is not the case on Linux bu
 
 
 * `-profilerEnableEngine`
-Enables Engine profiling which only works with the Arma profiling binary. This generates a LOT of data, there are sub-parameters to reduce the data output and make it more manegable.
-    * `-profilerEngineMTO` Only displays Engine profiling zones that occur in the Main Thread, as other threads are usually not interesting.
-    * `-profilerEngineNoFile` Hides all zones in the "file" category. There are a lot of file events and most of them are not interesting.
-    * `-profilerEngineNoMem` Hides all zones in the "memory" category. These are memory alloc/realloc/dealloc and such. Usually not interesting.
+Enables Engine profiling which only works with the Arma profiling binary. This generates a LOT of data, there are sub-parameters to enable some things which are disabled by default to reduce bandwidth requirements.
+    * `-profilerEngineThreads` Also displays non main-thread zones, these are usually not interesting and eat bandwith so they are default disabled.
+    * `-profilerEngineDoFile` Enables zones in the "file" category. There are a lot of file events and most of them are not interesting.
+    * `-profilerEngineDoMem` Enables zones in the "memory" category. These are memory alloc/realloc/dealloc and such. Usually not interesting.
 
 * `-profilerNoPaths`
 Omits paths to script files, thus reducing required bandwidth and memory.
