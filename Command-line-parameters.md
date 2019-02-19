@@ -24,3 +24,6 @@ Enables Engine profiling which only works with the Arma profiling binary. This g
 
 * `-profilerNoPaths`
 Omits paths to script files, thus reducing required bandwidth and memory.
+
+* `-profilerNoInstrumentation`
+Disables automatic instrumentation of every compiled script.
