@@ -27,3 +27,6 @@ Omits paths to script files, thus reducing required bandwidth and memory.
 
 * `-profilerNoInstrumentation`
 Disables automatic instrumentation of every compiled script.
+
+* `-profilerEnableFAlloc`
+Enables plotting of script type allocation counts, can be used to find memory "leaks".
