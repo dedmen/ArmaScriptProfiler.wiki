@@ -30,3 +30,6 @@ Disables automatic instrumentation of every compiled script.
 
 * `-profilerEnableFAlloc`
 Enables plotting of script type allocation counts, can be used to find memory "leaks".
+
+* `-profilerEnableNetwork`
+Enables network profiling
